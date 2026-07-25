@@ -1,0 +1,289 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Ban Quản Trị MatchDay",
+      "phone": "0900000001",
+      "email": "admin@matchday.vn",
+      "passwordHash": "$2a$10$AIWXROasET3UeTHfF.sdL.TaB/P9pCbU1pQwiikKfsbgVLVR.onw.",
+      "role": "admin",
+      "createdAt": "2026-07-24T03:32:34.790Z"
+    },
+    {
+      "id": "usr_owner1",
+      "name": "Nguyễn Văn Chủ Sân",
+      "phone": "0901234567",
+      "email": "owner@matchday.vn",
+      "passwordHash": "$2a$10$T/ZUIAUdAH9PwyxiIOo13OpmS2Cmfv4e7mgaTnU5ASsYIMkx5GCmO",
+      "role": "owner",
+      "createdAt": "2026-07-24T03:32:34.867Z"
+    },
+    {
+      "id": "usr_cust1",
+      "name": "Nguyễn Văn A (Khách Hàng)",
+      "phone": "0988888888",
+      "email": "customer@matchday.vn",
+      "passwordHash": "$2a$10$WwYEfFmW4tkJCy9mS9/9/.MkfqfWIfAPV//63cmkA3nr4.XLUWn2W",
+      "role": "customer",
+      "createdAt": "2026-07-24T03:32:34.935Z"
+    },
+    {
+      "id": "usr_cust2",
+      "name": "Trần Quốc Cường",
+      "phone": "0977777777",
+      "email": "cuong@matchday.vn",
+      "passwordHash": "$2a$10$s9nPXpH0Z2Vm4/yOpuZ2JuzzzyvOvvv24NqOEJevSeDDpmkVlDuwa",
+      "role": "customer",
+      "createdAt": "2026-07-24T03:32:34.999Z"
+    }
+  ],
+  "venues": [
+    {
+      "id": "ven_01",
+      "code": "SAN001",
+      "name": "Cụm Sân Bóng Sài Gòn Arena",
+      "address": "234 Điện Biên Phủ, Phường 15, Bình Thạnh, TP.HCM",
+      "phone": "0901234567",
+      "pitchTypes": [
+        "5",
+        "7",
+        "11"
+      ],
+      "image": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?auto=format&fit=crop&w=800&q=80",
+      "description": "Cụm sân cỏ nhân tạo đạt chuẩn FIFA, hệ thống đèn chiếu sáng LED hiện đại, có khán đài và căng tin.",
+      "lat": 10.8012,
+      "lng": 106.7112,
+      "ownerId": "usr_owner1",
+      "status": "ACTIVE",
+      "createdAt": "2026-07-24T03:32:34.999Z"
+    },
+    {
+      "id": "ven_02",
+      "code": "SAN002",
+      "name": "Cụm Sân Tân Bình Sport Complex",
+      "address": "45 Trương Công Định, Phường 14, Tân Bình, TP.HCM",
+      "phone": "0909876543",
+      "pitchTypes": [
+        "5",
+        "7"
+      ],
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=800&q=80",
+      "description": "Sân bóng thoáng mát, mặt cỏ mịn, phục vụ nước uống khoáng lạnh và có bãi đỗ xe ô tô rộng rãi.",
+      "lat": 10.7935,
+      "lng": 106.6492,
+      "ownerId": "usr_owner1",
+      "status": "ACTIVE",
+      "createdAt": "2026-07-24T03:32:34.999Z"
+    },
+    {
+      "id": "ven_03",
+      "code": "SAN003",
+      "name": "Cụm Sân Bóng Thống Nhất Prime (Chờ Duyệt)",
+      "address": "138 Lý Thường Kiệt, Quận 10, TP.HCM",
+      "phone": "0912345678",
+      "pitchTypes": [
+        "7",
+        "11"
+      ],
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80",
+      "description": "Cụm sân mới xây dựng với hệ thống tắm rửa nóng lạnh miễn phí, hồ bơi mini hồi phục thể lực.",
+      "lat": 10.7651,
+      "lng": 106.6601,
+      "ownerId": "usr_owner1",
+      "status": "PENDING",
+      "createdAt": "2026-07-24T03:32:34.999Z"
+    }
+  ],
+  "timeslots": [
+    {
+      "id": "slot_101",
+      "venueId": "ven_01",
+      "pitchName": "Sân 5A",
+      "pitchType": "5",
+      "timeSlot": "17:00 - 18:30",
+      "dayType": "Ngày thường",
+      "price": 350000,
+      "status": "TRONG",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "slot_102",
+      "venueId": "ven_01",
+      "pitchName": "Sân 5A",
+      "pitchType": "5",
+      "timeSlot": "18:30 - 20:00",
+      "dayType": "Ngày thường (Giờ Vàng)",
+      "price": 500000,
+      "status": "TRONG",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "slot_103",
+      "venueId": "ven_01",
+      "pitchName": "Sân 7B",
+      "pitchType": "7",
+      "timeSlot": "19:00 - 20:30",
+      "dayType": "Ngày thường (Giờ Vàng)",
+      "price": 800000,
+      "status": "TRONG",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "slot_104",
+      "venueId": "ven_01",
+      "pitchName": "Sân 11C",
+      "pitchType": "11",
+      "timeSlot": "17:30 - 19:30",
+      "dayType": "Cuối tuần",
+      "price": 1800000,
+      "status": "BAO_TRI",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "slot_201",
+      "venueId": "ven_02",
+      "pitchName": "Sân 5 Số 1",
+      "pitchType": "5",
+      "timeSlot": "18:00 - 19:30",
+      "dayType": "Ngày thường (Giờ Vàng)",
+      "price": 450000,
+      "status": "TRONG",
+      "date": "2026-07-24",
+      "lockedUntil": null,
+      "lockedBy": null
+    },
+    {
+      "id": "slot_202",
+      "venueId": "ven_02",
+      "pitchName": "Sân 7 Số 2",
+      "pitchType": "7",
+      "timeSlot": "19:30 - 21:00",
+      "dayType": "Cuối tuần",
+      "price": 750000,
+      "status": "TRONG",
+      "date": "2026-07-24"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_001",
+      "ticketCode": "VE-889102",
+      "customerId": "usr_cust1",
+      "customerName": "Nguyễn Văn A",
+      "customerPhone": "0988888888",
+      "venueId": "ven_01",
+      "venueName": "Cụm Sân Bóng Sài Gòn Arena",
+      "pitchName": "Sân 5A",
+      "pitchType": "5",
+      "timeSlot": "20:00 - 21:30",
+      "date": "2026-07-25",
+      "totalPrice": 400000,
+      "depositAmount": 120000,
+      "depositRate": 30,
+      "status": "CANCELLED",
+      "paymentMethod": "VNPAY",
+      "qrCodeData": "MATCHDAY-TICKET-VE-889102-SAIGON-ARENA",
+      "createdAt": "2026-07-23T22:32:34.999Z",
+      "cancelledAt": "2026-07-24T03:38:02.396Z"
+    },
+    {
+      "id": "bk_1784864248506",
+      "ticketCode": "VE-827627",
+      "customerId": "usr_cust1",
+      "customerName": "Nguyễn Văn A (Khách Hàng)",
+      "customerPhone": "0988888888",
+      "venueId": "ven_02",
+      "venueName": "Cụm Sân Tân Bình Sport Complex",
+      "pitchName": "Sân 5 Số 1",
+      "pitchType": "5",
+      "timeSlot": "18:00 - 19:30",
+      "slotId": "slot_201",
+      "date": "2026-07-24",
+      "totalPrice": 450000,
+      "depositRate": 30,
+      "depositAmount": 135000,
+      "status": "CANCELLED",
+      "paymentMethod": "MOMO",
+      "qrCodeData": "MATCHDAY-VE-827627-ven_02",
+      "autoUnlockAt": "2026-07-24T03:47:28.506Z",
+      "createdAt": "2026-07-24T03:37:28.506Z",
+      "paidAt": "2026-07-24T03:37:34.803Z",
+      "cancelledAt": "2026-07-24T03:37:52.978Z"
+    }
+  ],
+  "refunds": [
+    {
+      "id": "ref_1784864272978",
+      "bookingId": "bk_1784864248506",
+      "ticketCode": "VE-827627",
+      "customerName": "Nguyễn Văn A (Khách Hàng)",
+      "venueName": "Cụm Sân Tân Bình Sport Complex",
+      "pitchAndTime": "Sân 5 Số 1 | 18:00 - 19:30 (2026-07-24)",
+      "requestDate": "2026-07-24T03:37:52.978Z",
+      "reason": "bận đột xuất\n",
+      "depositPaid": 135000,
+      "refundRate": "0%",
+      "refundAmount": 0,
+      "method": "MOMO",
+      "status": "KHONG_HOAN_COC"
+    },
+    {
+      "id": "ref_1784864282396",
+      "bookingId": "bk_001",
+      "ticketCode": "VE-889102",
+      "customerName": "Nguyễn Văn A",
+      "venueName": "Cụm Sân Bóng Sài Gòn Arena",
+      "pitchAndTime": "Sân 5A | 20:00 - 21:30 (2026-07-25)",
+      "requestDate": "2026-07-24T03:38:02.396Z",
+      "reason": "không đủ thành viên",
+      "depositPaid": 120000,
+      "refundRate": "80%",
+      "refundAmount": 96000,
+      "method": "VNPAY",
+      "status": "HOAN_COC_THANH_CONG"
+    }
+  ],
+  "matchPosts": [
+    {
+      "id": "post_01",
+      "postCode": "GK-0012",
+      "ticketCode": "VE-889102",
+      "bookingId": "bk_001",
+      "customerId": "usr_cust1",
+      "customerName": "Nguyễn Văn A",
+      "customerPhone": "0988888888",
+      "venueName": "Cụm Sân Bóng Sài Gòn Arena",
+      "pitchName": "Sân 5A (Sân 5)",
+      "timeSlot": "20:00 - 21:30",
+      "date": "2026-07-25",
+      "desiredLevel": "Trung bình - Vui vẻ",
+      "missingPlayers": 3,
+      "estimatedCost": "Campuchia chia đều tiền cọc",
+      "description": "Đội mình đã cọc sân 20:00 tối mai. Cần tìm 1 đội giao lưu đá 5v5 văn minh không bạo lực. Liên hệ ngay nhé!",
+      "status": "HIDDEN",
+      "createdAt": "2026-07-24T01:32:34.999Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "cmp_01",
+      "complaintCode": "KN000087",
+      "customerId": "usr_cust2",
+      "customerName": "Trần Quốc Cường",
+      "bookingCode": "VE-889102",
+      "content": "Khung giờ sân bị trễ 15 phút do trận trước chưa ra sân. Đề nghị sân đền bù nước uống hoặc hỗ trợ gia hạn.",
+      "resolutionText": "Đã làm việc với chủ sân Sài Gòn Arena. Chủ sân đồng ý tặng 1 két nước suối và giảm 10% lần cọc tiếp theo.",
+      "status": "RESOLVED",
+      "priority": "HIGH",
+      "createdAt": "2026-07-23T03:32:34.999Z",
+      "resolvedAt": "2026-07-24T03:32:34.999Z"
+    }
+  ],
+  "systemConfig": {
+    "minDepositRate": 30,
+    "cancelRefundHours": 24,
+    "cancelRefundRate": 80,
+    "holdTimeoutMinutes": 10,
+    "complaintSlaHours": 48
+  }
+}
